@@ -14,7 +14,7 @@
 /* helpers the pages use */
 .grid { display: grid; }
 .pad { padding: 14px 18px; }
-.mt-sm { margin-top: 8px; } .mb-sm { margin-bottom: 8px; } .block { display: block; }
+.mt-sm { margin-top: 8px; } .mb-sm { margin-bottom: 8px; } .block:not(.btn) { display: block; }
 .break { overflow-wrap: anywhere; } .nowrap { white-space: nowrap; } .strike { text-decoration: line-through; }
 .ok { color: var(--green-ink); } .bad { color: var(--red-ink); }
 .clickable { cursor: pointer; }
